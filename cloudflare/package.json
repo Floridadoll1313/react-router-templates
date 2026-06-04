@@ -14,7 +14,7 @@
     "isbot": "^5.1.36",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
-    "react-router": "7.14.0"
+    "react-router": "7.15.0"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^1.29.1",
@@ -25,7 +25,7 @@
     "@types/react-dom": "^19.2.3",
     "tailwindcss": "^4.2.2",
     "typescript": "^5.9.3",
-    "vite": "^8.0.3",
+    "vite": "^8.0.5",
     "wrangler": "^4.75.0"
   }
 }
