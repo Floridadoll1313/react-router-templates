@@ -13,14 +13,14 @@
     "@react-router/express": "7.14.0",
     "@react-router/node": "7.14.0",
     "compression": "^1.8.0",
-    "drizzle-orm": "~0.36.3",
+    "drizzle-orm": "~0.45.2",
     "express": "^5.2.1",
     "isbot": "^5.1.36",
     "morgan": "^1.10.0",
     "postgres": "^3.4.8",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
-    "react-router": "7.14.0"
+    "react-router": "7.15.0"
   },
   "devDependencies": {
     "@react-router/dev": "7.14.0",
@@ -38,6 +38,6 @@
     "tailwindcss": "^4.2.2",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3",
-    "vite": "^8.0.3"
+    "vite": "^8.0.5"
   }
 }
